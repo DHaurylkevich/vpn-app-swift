@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		04542E403042277B00FD17B3 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 04542E3F3042277100FD17B3 /* .gitignore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		04739489304211C000819A22 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		04542E3F3042277100FD17B3 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		04739477304211BE00819A22 /* vpn-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "vpn-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		04739488304211C000819A22 /* vpn-appTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "vpn-appTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		04739492304211C000819A22 /* vpn-appUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "vpn-appUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -79,6 +84,7 @@
 				0473948B304211C000819A22 /* vpn-appTests */,
 				04739495304211C000819A22 /* vpn-appUITests */,
 				04739478304211BE00819A22 /* Products */,
+				04542E3F3042277100FD17B3 /* .gitignore */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				04542E403042277B00FD17B3 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

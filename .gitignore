@@ -1,0 +1,15 @@
+.DS_Store
+
+build/
+DerivedData/
+
+*.unassigned/
+*.xcuserstate
+xcuserdata/
+.csstore
+
+.build/
+.swiftpm/xcode/package.resolved
+.swiftpm/xcode/xcshareddata/
+
+*.moved-aside
